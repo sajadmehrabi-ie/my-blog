@@ -1,7 +1,7 @@
 ---
 title: "Notes on Systems and Design"
 date: 2026-12-30
-draft: false
+draft: true
 tags:
   - Systems Thinking
   - Design Thinking
