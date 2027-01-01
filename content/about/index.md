@@ -1,6 +1,6 @@
 ---
-title: "About"
-description: "Learn about Sajad Mehrabi's journey from graphic design to industrial engineering, and his interest in systems, business, and continuous improvement."
+title: "About Me"
+description: "Sajad Mehrabi's journey from graphic design to industrial engineering, and his interest in systems, business, and continuous improvement."
 ---
 
 I'm Sajad Mehrabi. I've spent most of my professional life trying to understand how things work and how they could work better.
