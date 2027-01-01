@@ -1,5 +1,5 @@
 ---
-title: "About Me"
+title: "About"
 description: "Sajad Mehrabi's journey from graphic design to industrial engineering, and his interest in systems, business, and continuous improvement."
 ---
 
