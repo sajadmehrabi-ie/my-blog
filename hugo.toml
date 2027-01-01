@@ -60,7 +60,7 @@ enableRobotsTXT = true
 # Controls the introductory text displayed above the post list on the homepage.
 
 [params.homeInfoParams]
-  Title = "My Journey Through Systems, Business, and Engineering."
+  Title = "My journey through systems, business, and engineering."
   Content = "Documenting ideas, experiences, and lessons along the way."
 
 
