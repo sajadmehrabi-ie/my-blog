@@ -1,31 +1,57 @@
+
 baseURL = "https://sajadmehrabi.ir/"
+
 title = "Sajad Mehrabi"
+
 theme = "PaperMod"
+
 locale = "en-us"
+
 enableRobotsTXT = true
 
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
 [params]
+
   author = "Sajad Mehrabi"
-  description = "Personal blog of Sajad Mehrabi, exploring industrial engineering, systems thinking, business, technology, and design."
-  keywords = ["Sajad Mehrabi", "Industrial Engineering", "Systems Thinking", "Business", "Design", "Technology"]
+
+  description = "Personal blog of Sajad Mehrabi, exploring industrial engineering, systems thinking, operations, management, business, and technology."
+
+  keywords = ["Sajad Mehrabi", "Industrial Engineering", "Systems Thinking", "Operations Management", "Business", "Technology"]
 
   defaultTheme = "auto"
+
   ShowReadingTime = true
+
   ShowShareButtons = false
+
   ShowPostNavLinks = true
+
   ShowBreadCrumbs = true
 
 [[menu.main]]
+
   name = "Home"
+
   url = "/"
+
   weight = 1
 
 [[menu.main]]
+
   name = "About"
+
   url = "/about/"
+
   weight = 2
 
 [[menu.main]]
+
   name = "Contact"
+
   url = "/contact/"
+
   weight = 3
+
