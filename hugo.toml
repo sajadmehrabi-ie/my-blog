@@ -62,3 +62,13 @@ enableRobotsTXT = true
 [params.homeInfoParams]
   Title = "My Journey Through Systems, Business, and Engineering."
   Content = "A personal record of ideas, experiences, and lessons along the way."
+
+
+[params.assets]
+  favicon = "/favicon.ico"
+  favicon16x16 = "/favicon-16x16.png"
+  favicon32x32 = "/favicon-32x32.png"
+  apple_touch_icon = "/apple-touch-icon.png"
+  safari_pinned_tab = "/favicon.svg"
+  android_chrome_192x192 = "/android-chrome-192x192.png"
+  android_chrome_512x512 = "/android-chrome-512x512.png"
