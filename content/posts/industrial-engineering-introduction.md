@@ -1,5 +1,5 @@
 ---
-title: "From Designing Things to Designing Systems"
+title: "From designing things to designing systems"
 date: 2027-01-01
 draft: false
 categories:
