@@ -17,7 +17,7 @@ enableRobotsTXT = true
 
   author = "Sajad Mehrabi"
 
-  description = "Documenting my journey through systems, business, and engineering."
+  description = "Documenting My Journey Through Systems, Business, and Engineering."
 
   keywords = ["Sajad Mehrabi", "Industrial Engineering", "Systems Thinking", "Operations Management", "Business", "Technology"]
 
@@ -55,3 +55,10 @@ enableRobotsTXT = true
 
   weight = 3
 
+
+# HOMEPAGE INTRODUCTION
+# Controls the introductory text displayed above the post list on the homepage.
+
+[params.homeInfoParams]
+  Title = "Documenting My Journey Through Systems, Business, and Engineering."
+  Content = "A personal record of ideas, experiences, and lessons along the way."
