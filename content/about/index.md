@@ -1,15 +1,18 @@
 ---
-title: "Sajad, and his daily experiments."
+title: "About me"
 ---
 
+I'm Sajad Mehrabi. I've spent most of my professional life trying to understand how things work and how they could work better.
 
-I'm Sajad Mehrabi, a graphic designer and Industrial Engineering student interested in the way systems, businesses, and ideas work.
+My journey started in graphic design, where I spent years working with businesses, founders, and creative teams. Along the way, I became increasingly curious about what happens beyond the design itself: how businesses operate, how decisions are made, and how different parts of an organisation come together.
 
-My professional journey began in graphic design, where I spent years working with businesses and collaborating with founders and teams. Over time, my curiosity expanded beyond visual communication toward the systems behind organizations: how they operate, make decisions, and improve.
+That curiosity eventually led me to Industrial Engineering, a field that brings together many of the things I've always been interested in: systems thinking, problem-solving, business processes, and continuous improvement.
 
-I'm currently studying Industrial Engineering, developing my understanding of analytical thinking, process improvement, and systems engineering.
+I'm currently studying Industrial Engineering and exploring the connections between engineering, business, technology, and management.
 
-This blog is a space for documenting what I learn, exploring ideas, and sharing observations across industrial engineering, business, technology, and design.
+This blog is where I document that journey, share what I'm learning, and explore ideas that catch my attention along the way.
 
-I believe there is value in understanding both how things look and how they work.
+I still enjoy looking at things and asking a simple question:
+
+**Could this work a little better?**
 
