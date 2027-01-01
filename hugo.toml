@@ -61,7 +61,7 @@ enableRobotsTXT = true
 
 [params.homeInfoParams]
   Title = "My Journey Through Systems, Business, and Engineering."
-  Content = "A personal record of ideas, experiences, and lessons along the way."
+  Content = "Documenting ideas, experiences, and lessons along the way."
 
 
 [params.assets]
